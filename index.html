@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Portal | Task 4</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+</head>
+
+<body>
+
+    <!-- ================= Header ================= -->
+
+    <header>
+
+        <h1>Student Registration Portal</h1>
+
+        <p>Cognifyz Technologies - Task 4</p>
+
+    </header>
+
+    <!-- ================= Main ================= -->
+
+    <main>
+
+        <div class="container">
+
+            <h2>Create Your Account</h2>
+
+            <form id="registrationForm">
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required>
+
+                    <small id="nameError"></small>
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                    <small id="emailError"></small>
+
+                </div>
+
+                <!-- Mobile -->
+
+                <div class="form-group">
+
+                    <label for="phone">Mobile Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your mobile number"
+                        required>
+
+                    <small id="phoneError"></small>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create Password"
+                            required>
+
+                        <span
+                            class="toggle-password"
+                            id="togglePassword">
+
+                             <span class="material-symbols-outlined">
+                                visibility
+                             </span>
+
+                        </span>
+
+                    </div>
+
+                    <div class="strength-container">
+
+                        <div id="strengthBar"></div>
+
+                    </div>
+
+                    <small id="passwordStrength"></small>
+
+                </div>
+
+                <!-- Confirm Password -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+
+                        Confirm Password
+
+                    </label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm Password"
+                            required>
+
+                        <span
+                            class="toggle-password"
+                            id="toggleConfirm">
+
+                          <span class="material-symbols-outlined">
+                            visibility
+                          </span>
+                        </span>
+
+                    </div>
+
+                    <small id="confirmPasswordError"></small>
+
+                </div>
+
+                <!-- Gender -->
+
+                <div class="form-group">
+
+                    <label>Gender</label>
+
+                    <div class="radio-group">
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Male"
+                                required>
+
+                            Male
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Female">
+
+                            Female
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Other">
+
+                            Other
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Date of Birth -->
+
+                <div class="form-group">
+
+                    <label for="dob">
+
+                        Date of Birth
+
+                    </label>
+
+                    <input
+                        type="date"
+                        id="dob"
+                        required>
+
+                </div>
+
+                <!-- Country -->
+
+                <div class="form-group">
+
+                    <label for="country">
+
+                        Country
+
+                    </label>
+
+                    <select id="country" required>
+
+                        <option value="">Select Country</option>
+
+                        <option value="India">India</option>
+
+                        <option value="USA">USA</option>
+
+                        <option value="Canada">Canada</option>
+
+                        <option value="Australia">Australia</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Skills -->
+
+                <div class="form-group">
+
+                    <label>Skills</label>
+
+                    <div class="checkbox-group">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                value="HTML">
+
+                            HTML
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                value="CSS">
+
+                            CSS
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                value="JavaScript">
+
+                            JavaScript
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                value="React">
+
+                            React
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Submit Button -->
+
+                <button
+                    type="submit"
+                    id="submitBtn">
+
+                    Register
+
+                </button>
+
+            </form>
+
+            <!-- Welcome Message -->
+
+            <div id="welcomeMessage"></div>
+
+            <!-- ================= Success Page ================= -->
+
+<div id="successPage" class="success-page">
+
+    <div class="success-card">
+
+        <h2>🎉 Registration Successful!</h2>
+
+        <p id="successText"></p>
+
+        <button id="registerAgain">
+
+            Register Another User
+
+        </button>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
